@@ -17,7 +17,7 @@
 8. Click `Generate` to generate the Visual Studio solution file.
 ![](https://github.com/pretyman/comp371-opengl-skeleton/wiki/images/Visual-Studio-08.jpg)
 9. Go to the folder chosen as the build folder
-10. Double click  the **solution file** (pay attention at the icon or if your view options shows extensions, the file has `.sln` extension`
+10. Double click  the **solution file** (pay attention at the icon or if your view options shows extensions, the file has `.sln` extension
 ![](https://github.com/pretyman/comp371-opengl-skeleton/wiki/images/Visual-Studio-09-10.jpg)
 11. With visual studio open, in the Solution Explorer, left click on the project `comp371-opengl-skeleton`
 12. Right click on `Set as StartUp Project`, to make it the project to run when you start debugging.
