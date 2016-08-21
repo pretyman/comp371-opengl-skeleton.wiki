@@ -3,8 +3,10 @@
 * [Visual Studio](https://github.com/pretyman/comp371-opengl-skeleton/wiki/Visual-Studio-Instructions)
 * [Xcode](https://github.com/pretyman/comp371-opengl-skeleton/wiki/Xcode-Instructions)
 * [QtCreator (Linux/OSX)](https://github.com/pretyman/comp371-opengl-skeleton/wiki/QtCreator-Instructions)
-* CLion (Win/Linux/OSX)
 
+### I know my stuff, what do I really need to do to get this working?
+
+You need to set the working directory of the process to where the shaders are. If you don't know how to do that, check the instructions above.
 
 ### Note for Linux platform
 
