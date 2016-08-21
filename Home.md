@@ -2,8 +2,8 @@
 ### CMake based build with instructions be used with:
 * [Visual Studio](https://github.com/pretyman/comp371-opengl-skeleton/wiki/Visual-Studio-Instructions)
 * [Xcode](https://github.com/pretyman/comp371-opengl-skeleton/wiki/Xcode-Instructions)
-* QtCreator (Lin/OSX)
-* CLion (Win/Lin/OSX)
+* [QtCreator (Linux/OSX)](https://github.com/pretyman/comp371-opengl-skeleton/wiki/QtCreator-Instructions)
+* CLion (Win/Linux/OSX)
 
 
 ### Note for Linux platform
