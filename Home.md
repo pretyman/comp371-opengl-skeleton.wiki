@@ -1,7 +1,7 @@
 # COMP371 Skeleton code for Windows, Linux and OSX
 ### CMake based build with instructions be used with:
 * [Visual Studio](https://github.com/pretyman/comp371-opengl-skeleton/wiki/Visual-Studio-Instructions)
-* Xcode
+* [Xcode](https://github.com/pretyman/comp371-opengl-skeleton/wiki/Xcode-Instructions)
 * QtCreator (Lin/OSX)
 * CLion (Win/Lin/OSX)
 
