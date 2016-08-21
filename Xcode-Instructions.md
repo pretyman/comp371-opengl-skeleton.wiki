@@ -1,7 +1,7 @@
 # Xcode Instructions
 
 * Make sure you have Xcode installed and command line tools
-* Install [brew](http://brew.sh) by running: `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"` 
+* Install [brew](http://brew.sh) by running in the Terminal: `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"` 
 * In the Terminal install CMake with `brew install cmake`
 * In the Terminal run the following commands:
 
