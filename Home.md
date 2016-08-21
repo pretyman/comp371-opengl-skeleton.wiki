@@ -2,8 +2,9 @@
 ### CMake based build with instructions be used with:
 * Visual Studio
 * Xcode
+* QtCreator (Lin/OSX)
 * CLion (Win/Lin/OSX)
-* QtCreator (Win/Lin/OSX)
+
 
 ### Note for OSX platform
 
