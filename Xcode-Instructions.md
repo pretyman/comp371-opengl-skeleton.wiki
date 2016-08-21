@@ -2,8 +2,8 @@
 
 * Make sure you have Xcode installed and command line tools
 * Install [brew](http://brew.sh) by running: `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"` 
-* Install CMake with `brew install cmake`
-* Open a Terminal an run the following commands:
+* In the Terminal install CMake with `brew install cmake`
+* In the Terminal run the following commands:
 
 ```Bash
 mkdir ~/Concordia
